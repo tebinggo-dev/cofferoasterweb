@@ -163,6 +163,9 @@
   .term h3{margin:0 0 8px;font-size:1.05rem}
   .term p{margin:0;color:var(--muted);font-size:.98rem}
   .term a{color:var(--copper);font-weight:600;overflow-wrap:anywhere}
+  .term-wide{grid-column:1/-1}
+  .term ol{margin:0;padding-left:1.25rem;color:var(--muted);font-size:.98rem;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px 32px}
+  .term li{padding-left:.15rem}
 
   footer{background:var(--espresso);color:var(--on-dark);padding:64px 0 54px}
   .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
@@ -180,6 +183,7 @@
     .products{grid-template-columns:1fr;max-width:520px}
     .order-grid{grid-template-columns:1fr;gap:40px}
     .terms{grid-template-columns:1fr}
+    .term ol{grid-template-columns:1fr}
     .foot-grid{grid-template-columns:1fr;gap:32px}
     section{padding:56px 0}
   }
@@ -375,15 +379,23 @@
       <div class="terms">
         <div class="term">
           <h3>Pre-order 7 hari</h3>
-          <p>Seluruh produk dipesan secara pre-order dengan masa persiapan 7 hari. Jadwal dan cara pengiriman dikonfirmasikan melalui email untuk setiap pesanan.</p>
+          <p>Seluruh produk dipesan secara pre-order dengan masa persiapan 7 hari, dihitung sejak pembayaran terkonfirmasi. Jadwal dan cara pengiriman dikonfirmasikan melalui email untuk setiap pesanan.</p>
         </div>
         <div class="term">
           <h3>Harga dan ongkos kirim</h3>
           <p>Harga produk tercantum dalam Rupiah, dengan tanda (*) berarti dalam ribu rupiah. Ongkos kirim dihitung berdasarkan kota tujuan dan disampaikan dalam email konfirmasi sebelum pembayaran.</p>
         </div>
-        <div class="term">
+        <div class="term term-wide">
           <h3>Pembatalan dan pengembalian dana</h3>
-          <p>Untuk menanyakan pembatalan, perubahan pesanan, atau ketentuan pengembalian dana, hubungi <a href="mailto:cs-stcr@ragatech.asia">cs-stcr@ragatech.asia</a> dan sertakan detail pesanan Anda.</p>
+          <ol>
+            <li>Pre-order 7 hari dihitung sejak pembayaran terkonfirmasi.</li>
+            <li>Pembatalan sebelum pesanan mulai disiapkan: dana dikembalikan penuh.</li>
+            <li>Pembatalan setelah pesanan mulai disiapkan tidak dapat dilakukan, kecuali kesalahan berasal dari Serawai Tuau Coffee Roaster.</li>
+            <li>Jika produk yang diterima rusak atau tidak sesuai pesanan, pembeli menghubungi <a href="mailto:cs-stcr@ragatech.asia">cs-stcr@ragatech.asia</a> maksimal 2 x 24 jam setelah produk diterima, disertai foto produk dan kemasan.</li>
+            <li>Setelah laporan terverifikasi, pembeli dapat memilih pengiriman ulang atau pengembalian dana.</li>
+            <li>Pengembalian dana dilakukan ke metode pembayaran asal maksimal 7 hari kerja setelah persetujuan.</li>
+            <li>Ongkos kirim retur untuk kesalahan penjual ditanggung penjual.</li>
+          </ol>
         </div>
       </div>
     </div>
