@@ -99,6 +99,18 @@
     border-top:1px solid rgba(243,233,215,.35);padding-top:20px;font-size:.98rem;
   }
   .hero-facts strong{color:var(--gold);font-weight:700}
+  /* Fine dark outline + soft shadow so hero text stays crisp over bright and dark areas of the photo */
+  .hero-place,.hero-copy h1,.hero-lede,.hero-facts{
+    text-shadow:
+      0 1px 1px rgba(12,6,2,.92),
+      1px 0 1px rgba(12,6,2,.55),
+      -1px 0 1px rgba(12,6,2,.55),
+      0 -1px 1px rgba(12,6,2,.45),
+      0 2px 10px rgba(12,6,2,.78),
+      0 0 22px rgba(12,6,2,.5);
+  }
+  .hero-copy h1{-webkit-text-stroke:.45px rgba(12,6,2,.42)}
+  .hero-place,.hero-lede,.hero-facts{-webkit-text-stroke:.25px rgba(12,6,2,.38)}
 
   /* ---------- Sections ---------- */
   section{padding:76px 0}
